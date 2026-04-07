@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heartbeat BPM Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Heartbeat BPM Tracker</h1>
+      <p class="subtitle">
+        Tap each time you physically feel a heartbeat. Your BPM estimate updates automatically from your recent taps.
+      </p>
+
+      <section class="panel tracker">
+        <div class="stats-grid">
+          <div>
+            <h2>Estimated BPM</h2>
+            <p id="bpmValue" class="bpm">--</p>
+            <p id="bpmLabel" class="small">Waiting for enough beats...</p>
+          </div>
+          <div>
+            <h2>Beats Logged</h2>
+            <p id="tapCount" class="metric">0</p>
+          </div>
+          <div>
+            <h2>Session Time</h2>
+            <p id="elapsedTime" class="metric">0.0s</p>
+          </div>
+        </div>
+
+        <button id="tapButton" class="tap-button" type="button">💓 Record Heartbeat</button>
+
+        <div class="controls">
+          <button id="newSessionBtn" type="button">Start New Session</button>
+          <button id="runDemoBtn" type="button">Showcase Demo</button>
+          <button id="clearHistoryBtn" type="button">Clear History</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Heart-Rate Zone Chart (Resting BPM)</h2>
+        <div class="zone-chart" aria-label="Heart-rate zone chart">
+          <div class="zone healthy-athletic"><span>Healthy / Athletic (50-59)</span></div>
+          <div class="zone normal"><span>Normal (60-100)</span></div>
+          <div class="zone concerning-low"><span>Concerning Low (&lt;50)</span></div>
+          <div class="zone concerning-high"><span>Concerning High (&gt;100)</span></div>
+          <div id="bpmMarker" class="bpm-marker" hidden></div>
+        </div>
+        <p class="small">Reference only, not a diagnosis. If symptoms are concerning, seek medical care.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Previous Sessions</h2>
+        <p class="small">Your latest sessions are automatically remembered on this device.</p>
+        <ul id="historyList" class="history-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
