@@ -1,0 +1,139 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f5f8;
+  color: #1e293b;
+}
+
+.container {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5rem;
+}
+
+.subtitle {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d9e0e8;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 6%);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  gap: 0.8rem;
+}
+
+.bpm {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin: 0;
+  color: #b91c1c;
+}
+
+.metric {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.tap-button {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+  color: #fff;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+button {
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #c4ced8;
+  border-radius: 8px;
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+.zone-chart {
+  margin-top: 0.5rem;
+  position: relative;
+  border: 1px solid #d4dbe5;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.zone {
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid #edf2f7;
+  font-weight: 600;
+}
+
+.zone:last-child {
+  border-bottom: none;
+}
+
+.healthy-athletic {
+  background: #d1fae5;
+}
+
+.normal {
+  background: #dbeafe;
+}
+
+.concerning-low,
+.concerning-high {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.bpm-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #111827;
+}
+
+.history-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.small {
+  color: #475569;
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 600px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
